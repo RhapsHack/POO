@@ -1,0 +1,10 @@
+tuve problemas con lo arrey por que me marcaba que estaban vacias uy me puse a investigar por lo que puse un null
+el programa esta incompleto, solo llega hasta apartar citaas por lo que falta salir del programa y cancelar citas
+el programa se debe compilar javac CitasMedicas.java
+el programa se debe ejecutar java CitasMedicas.java
+primero se debe de escoger un numero del 1 al 2 (no esta completo el programa)
+1 para ver horarios
+2 para agendar citas
+	escoger el horario
+	poner nombre
+	por que va

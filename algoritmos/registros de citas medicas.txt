@@ -1,0 +1,33 @@
+car
+acterísticas del programa:
+	max 5 citas por dia
+	apartar cita 
+	por que va
+	horarios de citas
+	apartar citas
+	que citas tiene para "Hoy"
+	cancelar citas por paciente
+	
+que hace mi programa?
+mostrar menú con opciones 1)mostrar citas disponibles 2)apartar citas 3)cancelar citas 4)salir del programa
+pedir un valor del 1 al 4 
+leer el valor
+si se lee el valor 1 
+	mostrara las citas con sus horarios disponibles(cada cita será de una hora)
+si se lee el valor 2 
+	mostrara el las citas disponibles con sus horarios del (1,5)
+	pedir el valor (1-5)
+	pedir nombre y el por que va
+	bajar el numero de citas disponibles -1
+	guardar la información del usuario
+si se lee la opción 3 
+	pedir al usuario nombre para cancelar cita
+	verificar nombre para ver si tiene agendada la cita
+	si esta agendada aumentar las citas disponibles +1
+	actualizar la información de las citas
+si se lee el valor 4 
+	salir del programa
+
+
+
+	
